@@ -1,0 +1,1 @@
+Dans votre installation de Providence, dézipper le plugin dans providence/app/plugins de façon à avoir un fichier à l'emplacement providence/app/plugins/museesDeFrance/museesDeFrancePlugin.php
