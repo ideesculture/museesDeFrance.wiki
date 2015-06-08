@@ -1,3 +1,10 @@
+## Important
+
+![new](http://www.ddindia.gov.in/Technical/PublishingImages/gif_new.gif) A partir de juin 2015, le plugin compte désormais 2 profils : joconde-sans-thesaurus.xml et 
+[joconde-thesaurus-archives-documentation.xml](https://raw.githubusercontent.com/ideesculture/museesDeFrance/master/assets/profile/joconde-thesaurus-archives-documentation.xml)
+
+Ce second profil est assez volumineux et peut prendre jusqu'à 1h30 pour être déployé (patience !). En contrepartie, il contient à la fois les structures EAD/ISAD-G ; Joconde ; et une structure Livre/Périodiques simple.
+
 ## A propos
 
 Le profil Joconde vous permet d'installer la structure requise pour l'inventaire et la gestion documentaire des collections des Musées de France.
