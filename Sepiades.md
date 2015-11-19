@@ -47,66 +47,66 @@ Contient :
 
 ### 2. Acquisition
 Contient : 
-3. Code d’acquisition 
-4. Lieu (permanent ou temporaire) 
-12. Restrictions à l’accès / copyright 
-21. Contenu de la collection / du groupe
+- Code d’acquisition 
+- Lieu (permanent ou temporaire) 
+- Restrictions à l’accès / copyright 
+- Contenu de la collection / du groupe
 
 ### 3. Collection
 Contient : 
-1. Code de référence
-4. Lieu (permanent ou temporaire) 
-5. Description 
-6. Titre 
-7. Créateur 
-8. Descripteurs / vedettes
-9. Noms 
-10. Date
-11. Lieu géographique 
-12. Restrictions à l’accès / copyright 
-13. Relations 
-14. Description physique 
-19. Références 
-20. Origines de la collection / du groupe 
-21. Contenu de la collection / du groupe
+- Code de référence
+- Lieu (permanent ou temporaire) 
+- Description 
+- Titre 
+- Créateur 
+- Descripteurs / vedettes
+- Noms 
+- Date
+- Lieu géographique 
+- Restrictions à l’accès / copyright 
+- Relations 
+- Description physique 
+- Références 
+- Origines de la collection / du groupe 
+- Contenu de la collection / du groupe
 
 ### 4. Groupe
 Contient : 
-1. Code de référence
-4. Lieu (permanent ou temporaire) 
-5. Description 
-6. Titre 
-7. Créateur 
-8. Descripteurs / vedettes
-9. Noms 
-10. Date
-11. Lieu géographique 
-12. Restrictions à l’accès / copyright 
-13. Relations 
-14. Description physique 
-19. Références 
-20. Origines de la collection / du groupe 
-21. Contenu de la collection / du groupe
+- Code de référence
+- Lieu (permanent ou temporaire) 
+- Description 
+- Titre 
+- Créateur 
+- Descripteurs / vedettes
+- Noms 
+- Date
+- Lieu géographique 
+- Restrictions à l’accès / copyright 
+- Relations 
+- Description physique 
+- Références 
+- Origines de la collection / du groupe 
+- Contenu de la collection / du groupe
 
 ### 5. Photographie
 Contient : 
-1. Code de référence
-4. Lieu (permanent ou temporaire) 
-5. Description 
-6. Titre 
-7. Créateur 
-8. Descripteurs / vedettes
-9. Noms 
-10. Date
-11. Lieu géographique 
-12. Restrictions à l’accès / copyright 
-13. Relations 
-14. Description physique 
-15. Identification technique 
-16. Dimensions 
-17. Type de photographie 
-18. Format du fichier 
-19. Références 
+- Code de référence
+- Lieu (permanent ou temporaire) 
+- Description 
+- Titre 
+- Créateur 
+- Descripteurs / vedettes
+- Noms 
+- Date
+- Lieu géographique 
+- Restrictions à l’accès / copyright 
+- Relations 
+- Description physique 
+- Identification technique 
+- Dimensions 
+- Type de photographie 
+- Format du fichier 
+- Références 
 
 ## Consulter les correspondances (fichier Excel)
 
