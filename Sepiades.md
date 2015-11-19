@@ -20,8 +20,8 @@ Depuis 2004 SEPIA est un réseau indépendant coordonné par la Commission europ
 4. Lieu (permanent ou temporaire) 
 5. Description 
 6. Titre 
-7. Créateur 
- [8. Descripteurs](https://github.com/ideesculture/museesDeFrance/wiki/Descripteurs)
+7. Créateur
+8. [Descripteurs](https://github.com/ideesculture/museesDeFrance/wiki/Descripteurs)
 9. Noms 
 10. Date
 11. Lieu géographique 
