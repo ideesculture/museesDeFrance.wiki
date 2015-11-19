@@ -89,6 +89,24 @@ Contient :
 21. Contenu de la collection / du groupe
 
 ### 5. Photographie
+Contient : 
+1. Code de référence
+4. Lieu (permanent ou temporaire) 
+5. Description 
+6. Titre 
+7. Créateur 
+8. Descripteurs / vedettes
+9. Noms 
+10. Date
+11. Lieu géographique 
+12. Restrictions à l’accès / copyright 
+13. Relations 
+14. Description physique 
+15. Identification technique 
+16. Dimensions 
+17. Type de photographie 
+18. Format du fichier 
+19. Références 
 
 ## Consulter les correspondances (fichier Excel)
 
