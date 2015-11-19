@@ -14,7 +14,27 @@ Depuis 2004 SEPIA est un réseau indépendant coordonné par la Commission europ
 (https://www.academia.edu/6553951/Edwin_Klijn_and_Yola_de_Lusenet_SEPIADES_Cataloguing_photographic_collections)
 
 ## Liste des rubriques
+1. Code de référence
+2. Nom de l’institution
+3. Code d’acquisition 
+4. Lieu (permanent ou temporaire) 
+5. Description 
+6. Titre 
+7. Créateur 
 [8. Descripteurs](https://github.com/ideesculture/museesDeFrance/wiki/Descripteurs)
+9. Noms 
+10. Date
+11. Lieu géographique 
+12. Restrictions à l’accès / copyright 
+13. Relations 
+14. Description physique 
+15. Identification technique 
+16. Dimensions 
+17. Type de photographie 
+18. Format du fichier 
+19. Références 
+20. Origines de la collection / du groupe 
+21. Contenu de la collection / du groupe
 
 ## Ecrans de saisie
 
@@ -25,7 +45,13 @@ Contient :
 - Nom de l'institution
 - Description
 
-### 2. Acquisitions
+### 2. Acquisition
+
+### 3. Collection
+
+### 4. Groupe
+
+### 5. Photographie
 
 ## Consulter les correspondances (fichier Excel)
 
