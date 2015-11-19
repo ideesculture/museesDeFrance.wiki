@@ -6,6 +6,16 @@ Depuis 2004 SEPIA est un réseau indépendant coordonné par la Commission europ
 
 ## Documentation
 [PHOTO Memoriav : Recommandations pour la conservations des photos](http://fr.memoriav.ch/dokument/Empfehlungen/recommandations_photo_fr.pdf)
+[]
+(http://www.ica.org/7364/ressources-de-paag/sepiades-recommendations-for-cataloguing-photographic-collections.html)
 
 ## Liste des rubriques
 [8. Descripteurs](https://github.com/ideesculture/museesDeFrance/wiki/Descripteurs)
+
+## Ecrans de saisie
+1. Institution
+
+Contient : 
+- Code institution
+- Nom de l'institution
+- Description
