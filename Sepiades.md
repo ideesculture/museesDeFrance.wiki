@@ -22,3 +22,7 @@ Contient :
 - Description
 
 ### 2. Acquisitions
+
+## Consulter les correspondances (fichier Excel)
+
+https://www.dropbox.com/s/qwerjhgxyzux3y9/correspondance-sepiades-champs-collectiveaccess.xlsx?dl=0
