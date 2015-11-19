@@ -53,8 +53,40 @@ Contient :
 21. Contenu de la collection / du groupe
 
 ### 3. Collection
+Contient : 
+1. Code de référence
+4. Lieu (permanent ou temporaire) 
+5. Description 
+6. Titre 
+7. Créateur 
+8. Descripteurs / vedettes
+9. Noms 
+10. Date
+11. Lieu géographique 
+12. Restrictions à l’accès / copyright 
+13. Relations 
+14. Description physique 
+19. Références 
+20. Origines de la collection / du groupe 
+21. Contenu de la collection / du groupe
 
 ### 4. Groupe
+Contient : 
+1. Code de référence
+4. Lieu (permanent ou temporaire) 
+5. Description 
+6. Titre 
+7. Créateur 
+8. Descripteurs / vedettes
+9. Noms 
+10. Date
+11. Lieu géographique 
+12. Restrictions à l’accès / copyright 
+13. Relations 
+14. Description physique 
+19. Références 
+20. Origines de la collection / du groupe 
+21. Contenu de la collection / du groupe
 
 ### 5. Photographie
 
