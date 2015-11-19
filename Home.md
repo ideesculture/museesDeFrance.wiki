@@ -14,4 +14,4 @@ Le plugin museesDeFrance contient une structure de saisie rassemblant différent
 - Musées de France (structure joconde)
 - Archives : EAD/ISAD-G
 - Documentation : Unimarc simplifié
-- Photographies anciennes : Sepiades
+- Photographies anciennes : [Sepiades](https://github.com/ideesculture/museesDeFrance/wiki/Sepiades)
