@@ -46,6 +46,11 @@ Contient :
 - Description
 
 ### 2. Acquisition
+Contient : 
+3. Code d’acquisition 
+4. Lieu (permanent ou temporaire) 
+12. Restrictions à l’accès / copyright 
+21. Contenu de la collection / du groupe
 
 ### 3. Collection
 
