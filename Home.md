@@ -8,10 +8,10 @@ Welcome to the museesDeFrance wiki!
 
 [Installer un thésaurus des Musées de France](Installer-les-vocabulaires-des-mus%C3%A9es-de-France)  depuis le plugin museesDeFrance
 
-## Récolement
+## Profils de données
 
-(à venir)
-
-## Connexion à l'application Inventaire
-
-(à venir)
+Le plugin museesDeFrance contient une structure de saisie rassemblant différents standards de description : 
+- Musées de France (structure joconde)
+- Archives : EAD/ISAD-G
+- Documentation : Unimarc simplifié
+- Photographies anciennes : Sepiades
