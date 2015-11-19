@@ -13,7 +13,8 @@ Depuis 2004 SEPIA est un réseau indépendant coordonné par la Commission europ
 [8. Descripteurs](https://github.com/ideesculture/museesDeFrance/wiki/Descripteurs)
 
 ## Ecrans de saisie
-1. Institution
+
+### 1. Institution
 
 Contient : 
 - Code institution
