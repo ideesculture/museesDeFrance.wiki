@@ -11,7 +11,7 @@ Welcome to the museesDeFrance wiki!
 ## Profils de données
 
 Le plugin museesDeFrance contient une structure de saisie rassemblant différents standards de description : 
-- Musées de France (structure joconde)
-- Archives : EAD/ISAD-G
-- Documentation : Unimarc simplifié
+- [Musées de France](Données-Musées-de-France) (structure joconde)
+- Archives : [EAD/ISAD-G](EAD/ISAD-G)
+- Documentation : [Unimarc simplifié](Unimarc-simplifié)
 - Photographies anciennes : [Sepiades](https://github.com/ideesculture/museesDeFrance/wiki/Sepiades)
