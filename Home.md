@@ -12,12 +12,12 @@ Welcome to the museesDeFrance wiki!
 
 Le plugin museesDeFrance contient une structure de saisie rassemblant différents standards de description : 
 - [Musées de France](Données-Musées-de-France) (structure joconde)
-- Archives : [EAD/ISAD-G](EAD/ISAD-G)
+- Archives : [EAD/ISAD-G](EAD)
 - Documentation : [Unimarc simplifié](Unimarc-simplifié)
 - Photographies anciennes : [Sepiades](https://github.com/ideesculture/museesDeFrance/wiki/Sepiades)
 
 ## Fonctionnalités
 
-- [Inventaire réglementaire](Inventaire_réglementaire)
-- [Récolement décennal](Récolement_décennal)
-- [Export joconde](Export_joconde)
+- [Inventaire réglementaire](Inventaire-réglementaire)
+- [Récolement décennal](Récolement-décennal)
+- [Export joconde](Export-joconde)
