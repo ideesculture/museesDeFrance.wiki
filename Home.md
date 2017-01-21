@@ -8,6 +8,8 @@ Welcome to the museesDeFrance wiki!
 
 [Installer un thésaurus des Musées de France](Installer-les-vocabulaires-des-mus%C3%A9es-de-France)  depuis le plugin museesDeFrance
 
+[Patcher CollectiveAccess pour exporter au format Joconde](Patcher-CollectiveAccess-pour-exporter-au-format-Joconde)
+
 ## Profils de données
 
 Le plugin museesDeFrance contient une structure de saisie rassemblant différents standards de description : 
