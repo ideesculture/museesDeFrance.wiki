@@ -29,3 +29,10 @@ Vous devez modifier le fichier setup.php situé à la racine de l'installation d
 A l'aide d'un éditeur de texte, cherchez la ligne __CA_ALLOW_INSTALLER_TO_OVERWRITE_EXISTING_INSTALLS__ et passez la valeur à true
 
 Une fois ceci fait, vous pourrez relancer l'installation de la base de données, voir plus haut.
+
+## Installer en ligne de commande
+
+Se placer en ligne de commandes dans le répertoire racine de Providence, recopier le profil dans install/profiles/xml puis : 
+````
+./bin/caUtils install -n joconde-sans-thesaurus-archives-documentation -e contact@ideesculture.com --overwrite
+````
