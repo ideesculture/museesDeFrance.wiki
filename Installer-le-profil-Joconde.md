@@ -34,5 +34,5 @@ Une fois ceci fait, vous pourrez relancer l'installation de la base de données,
 
 Se placer en ligne de commandes dans le répertoire racine de Providence, recopier le profil dans install/profiles/xml puis : 
 ````
-./bin/caUtils install -n joconde-sans-thesaurus-archives-documentation -e contact@ideesculture.com --overwrite
+./bin/caUtils install -n joconde -p /chemin/vers/le/profil -e contact@ideesculture.com --overwrite
 ````
