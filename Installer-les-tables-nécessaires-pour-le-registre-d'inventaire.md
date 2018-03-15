@@ -1,1 +1,1 @@
-- Exécuter le script SQL situé dans museesDeFrance/assets/inventaire_db_structure/db_structure.sql
+- Exécuter le script SQL situé dans [museesDeFrance/assets/inventaire_db_structure/db_structure.sql](https://github.com/ideesculture/museesDeFrance/blob/master/assets/inventaire_db_structure/db_structure.sql)
