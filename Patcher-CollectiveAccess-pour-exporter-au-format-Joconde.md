@@ -4,4 +4,4 @@ Il y a 3 fichiers à modifier/déployer pour exporter au format Joconde depuis C
 
 Une fois ces patchs réalisés, vous pouvez charger votre feuille de correspondance via Gérer > Exports, cliquer à droite sur (+) Exports de données, puis glissez la feuille de correspondance. Vous avez un exemple de démarrage dans ce dossier : [20180315_musee_export_joconde_exemple.xlsx](https://github.com/ideesculture/museesDeFrance/blob/master/export-joconde/20180315_musee_export_joconde_exemple.xlsx).
 
-Une fois la feuille d'export chargé, cet export devient disponible sous chaque notice, dans la partie supérieure gauche de l'affichage (inspecteur), une fois l'objet ouvert en modification.
+Une fois la feuille d'export chargée, cet export devient disponible sous chaque notice, dans la partie supérieure gauche de l'affichage (inspecteur), une fois l'objet ouvert en modification.
