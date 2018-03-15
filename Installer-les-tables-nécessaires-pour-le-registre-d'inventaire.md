@@ -1,0 +1,1 @@
+- Exécuter le script SQL situé dans museesDeFrance/assets/inventaire_db_structure/db_structure.sql
