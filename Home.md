@@ -19,9 +19,3 @@ Le plugin museesDeFrance contient une structure de saisie rassemblant différent
 - Archives : [EAD/ISAD-G](EAD)
 - Documentation : [Unimarc simplifié](Unimarc-simplifié)
 - Photographies anciennes : [Sepiades](https://github.com/ideesculture/museesDeFrance/wiki/Sepiades)
-
-## Fonctionnalités
-
-- [Inventaire réglementaire](Inventaire-réglementaire)
-- [Récolement décennal](Récolement-décennal)
-- [Export joconde](Export-joconde)
