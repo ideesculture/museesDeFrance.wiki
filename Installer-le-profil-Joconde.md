@@ -6,7 +6,11 @@ Lien de téléchargement direct du profil :
 
 Attention, selon votre installation, il est possible que vous ayez un message d'erreur de validation. Dans ce cas, vous pourrez avoir besoin de remplacer le fichier [profile.xsd](https://raw.githubusercontent.com/ideesculture/museesDeFrance/refs/heads/master/assets/profile/profile.xsd) dans le même répertoire.
 
-Ce second profil est assez volumineux (patience !). En contrepartie, il contient à la fois les structures EAD/ISAD-G ; Joconde ; et une structure Livre/Périodiques simple. Vous devrez toutefois utiliser le plugin pour charger les thésaurus des Musées de France.
+Le répertoire contenant les versions du profil :
+
+https://github.com/ideesculture/museesDeFrance/tree/master/assets/profile
+
+Ce profil contient à la fois les structures EAD/ISAD-G ; Joconde ; et une structure Livre/Périodiques simple. Vous devrez toutefois utiliser le plugin pour charger les thésaurus des Musées de France.
 
 ## A propos
 
