@@ -24,6 +24,19 @@ Recopier le fichier du plugin suivant : museesDeFrance/assets/profile/joconde-sa
 
 Lancez ensuite l'installation de CollectiveAccess via http://votre_serveur/providence/install, vous verrez Joconde dans la liste des profils disponibles.
 
+## Si vous avez installé CollectiveAccess avec un autre profil, par exemple celui par défaut, et que vous voulez l'écraser avec la structure de données Joconde
+
+Situation de départ :
+- XAMP/MAMP/autre installation Apache+PHP+MySQL
+- CollectiveAccess accessible dans http://localhost/providence
+- Dans Nouveau > Objets, vous ne voyez pas "Objets affectés" parmi les types d'objet
+
+Avant tout, assurez vous d'avoir copié le profil (ici : https://raw.githubusercontent.com/ideesculture/museesDeFrance/refs/heads/master/assets/profile/profil_joconde_v3.xml) dans install/profiles/xml, sous le nom profil_joconde_v3.xml
+
+Dans le fichier setup.php, à la racine, vous avez un paramètre __CA_ALLOW_INSTALLER_TO_OVERWRITE_EXISTING_INSTALLS__ remplacez la valeur false par true
+
+Dans votre navigateur, allez sur l'adresse d'installation, probablement quelque chose comme http://localhost/providence/install/ et refaites l'installation de la base en ayant choisi "Joconde" dans la liste déroulante.
+
 ## Si vous avez déjà une base CollectiveAccess ou que vous utilisez un package Quickstart
 
 Installez le plugin dans CollectiveAccess, connectez vous dans Providence et dans le menu Procédures réglementaires, choisissez Installation du profil.
