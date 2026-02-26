@@ -5,5 +5,6 @@ Repris en 2026 avec le soutien du Musée du Château de Mayenne (réalisation de
 Pour en savoir plus : [Spécifications d'export vers Joconde - Catalogue collectif des collections des Musées de France](https://www.culture.gouv.fr/thematiques/musees/pour-les-professionnels/rendre-les-collections-accessibles-aux-publics/assurer-la-diffusion-numerique-des-collections/participer-a-joconde-catalogue-collectif-des-collections-des-musees-de-france/informations-techniques-liees-a-la-participation-d-un-musee-de-france-a-joconde-catalogue-collectif-des-collections-des-musees-de-france/specifications-d-export-vers-joconde-catalogue-collectif-des-collections-des-musees-de-france)
 
 
-[Base POP : ministère de la culture](https://pop.culture.gouv.fr/)
 ![Base POP](https://www.culture.gouv.fr/var/culture/storage/images/_aliases/metadata/9/1/9/3/3653919-1-fre-FR/POP.jpg)
+
+[Base POP : ministère de la culture](https://pop.culture.gouv.fr/)
